@@ -3,19 +3,19 @@
     "parts": [
       {
         "size": 20971520,
-        "url": "0.145.2/part-000.bin"
+        "url": "0.146.1/part-000.bin"
       },
       {
         "size": 20971520,
-        "url": "0.145.2/part-001.bin"
+        "url": "0.146.1/part-001.bin"
       },
       {
-        "size": 9193277,
-        "url": "0.145.2/part-002.bin"
+        "size": 10121530,
+        "url": "0.146.1/part-002.bin"
       }
     ],
-    "sha256": "ba09f96a327cadc24371b9dd8d876418c8d6dde298847fab318847be8c44cc5a",
-    "size": 151660544
+    "sha256": "7b81dc3d3764225154d65fcf6756e82b121efec4b92fd3baf2989deb98fd4291",
+    "size": 153999360
   },
   "patches": [
     {
@@ -185,8 +185,19 @@
       ],
       "sha256": "4ea58417c035e2ea70e0460eaaf10b47f0ed92616c110c3716f338d67e5880f7",
       "size": 35594
+    },
+    {
+      "name": "patch-E.MPQ",
+      "parts": [
+        {
+          "size": 15027846,
+          "url": "patch-E/part-000.bin"
+        }
+      ],
+      "sha256": "c26d30fe34760124310e501818fcf084571de05b9d143d484525de8a463b6b8f",
+      "size": 21007501
     }
   ],
   "source": "https://wow.aethus.pl",
-  "version": "0.145.2"
+  "version": "0.146.1"
 }
