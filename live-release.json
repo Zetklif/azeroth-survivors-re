@@ -3,19 +3,19 @@
     "parts": [
       {
         "size": 20971520,
-        "url": "0.146.1/part-000.bin"
+        "url": "0.148.0/part-000.bin"
       },
       {
         "size": 20971520,
-        "url": "0.146.1/part-001.bin"
+        "url": "0.148.0/part-001.bin"
       },
       {
-        "size": 10121530,
-        "url": "0.146.1/part-002.bin"
+        "size": 10147101,
+        "url": "0.148.0/part-002.bin"
       }
     ],
-    "sha256": "7b81dc3d3764225154d65fcf6756e82b121efec4b92fd3baf2989deb98fd4291",
-    "size": 153999360
+    "sha256": "62c626f5192890443973b09abbdf545a6cabd8a139618ce6e2f23d4da8fea420",
+    "size": 154096128
   },
   "patches": [
     {
@@ -199,5 +199,5 @@
     }
   ],
   "source": "https://wow.aethus.pl",
-  "version": "0.146.1"
+  "version": "0.148.0"
 }
